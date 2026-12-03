@@ -1,4 +1,4 @@
-## Hi, I'm Mamadou Lamine Diassy 👋
+## Hi, I'm Mamadou Lamine DIASSY 👋
 
 **Software Engineer** focused on **Java & Spring Boot backends**, with a strong interest in **cloud (AWS)** and **DevOps**.
 
